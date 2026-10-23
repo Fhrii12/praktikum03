@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Profil Fahri</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; background: #eef1f5; }
+        .wrapper { max-width: 900px; margin: 0 auto; background: white; }
+        header { background: #1f4e79; color: white; padding: 15px 20px; }
+        header h1 { margin: 0; font-size: 22px; }
+        nav { background: #2e75b6; padding: 8px 20px; }
+        nav a { color: white; margin-right: 15px; text-decoration: none; }
+        .atas { display: flex; gap: 20px; padding: 20px; }
+        .atas img { width: 200px; height: 240px; object-fit: cover; }
+        .biodata h2 { margin-top: 0; }
+        aside { width: 150px; text-align: right; }
+        article { padding: 0 20px; line-height: 1.6; text-align: justify; }
+        .multimedia { display: flex; gap: 20px; padding: 20px; flex-wrap: wrap; }
+        .koleksi { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; width: 330px; }
+        .koleksi img { width: 100%; height: 110px; object-fit: cover; }
+        .cv { padding: 0 20px 20px; }
+        .cv a { color: #1f4e79; }
+        fieldset { border: 1px solid black; }
+        footer { background: #1f4e79; color: white; text-align: center; padding: 10px; }
+    </style>
+</head>
+<body>
+<div class="wrapper">
+
+    <header>
+        <h1>Web Profil Mahasiswa</h1>
+    </header>
+
+    <nav>
+        <a href="#biodata">Biodata</a>
+        <a href="#tentang">Tentang Saya</a>
+        <a href="#multimedia">Multimedia</a>
+        <a href="#cv">CV</a>
+    </nav>
+
+    <section class="atas" id="biodata">
+        <img src="img/fahri1.jpeg" alt="Foto diri">
+        <div class="biodata">
+            <h2>Muhammad Alghifary Malik</h2>
+            <table>
+                <tr><td>NIM</td><td>: 0110226047</td></tr>
+                <tr><td>Tempat, Tgl Lahir</td><td>: Jakarta, 24 Desember 2007</td></tr>
+                <tr><td>Program Studi</td><td>: Teknik Informatika</td></tr>
+                <tr><td>Alamat</td><td>: Jakarta Selatan,Pancoran</td></tr>
+                <tr><td>Email</td><td>: muhammadalghifari556@gmail.com</td></tr>
+                <tr><td>Telepon</td><td>: 085772027364</td></tr>
+            </table>
+        </div>
+        <aside>
+            <h4>Kategori</h4>
+            <p>Web<br>UI/UX<br>Fotografi</p>
+        </aside>
+    </section>
+
+    <article id="tentang">
+        <p>Paragraf pertama: perkenalan singkat tentang diri Anda, asal, pendidikan, dan apa yang sedang Anda pelajari.</p>
+        <p>Paragraf kedua: minat, hobi, pengalaman, dan cita-cita Anda.</p>
+    </article>
+
+    <section class="multimedia" id="multimedia">
+        <video controls width="300">
+            <source src="media/fahri%20vid.mp4" type="video/mp4">
+        </video>
+
+        <div class="koleksi">
+            <img src="img/fahri2.jpeg" alt="Foto 2">
+            <img src="img/fahri3.jpeg" alt="Foto 3">
+            <img src="img/fahri4.jpeg" alt="Foto 4">
+        </div>
+    </section>
+
+    <section class="cv" id="cv">
+        <h2>Curriculum Vitae</h2>
+        <p><a href="files/CV.pdf" target="_blank" rel="noopener">Lihat CV</a> |
+            <a href="files/CV.pdf" download>Unduh CV</a></p>
+    </section>
+</div>
+</body>
+</html>

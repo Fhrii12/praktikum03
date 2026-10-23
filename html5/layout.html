@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Layout HTML5</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; }
+        header { background: yellow; padding: 15px; }
+        nav { background: greenyellow; padding: 10px 15px; margin: 5px 0; }
+        nav a { margin-right: 15px; color: black; font-weight: bold; text-decoration: none; }
+        .main { display: flex; gap: 5px; }
+        article { flex: 3; background: #ffcc66; padding: 15px; }
+        section { background: #ffdd66; border: 1px solid #cc9900; padding: 10px; margin-bottom: 10px; }
+        aside { flex: 1; background: #00e0c6; padding: 15px; }
+        aside img { width: 100%; margin-bottom: 10px; }
+        footer { background: yellow; padding: 10px 15px; margin-top: 5px; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Fahri web profile</h1>
+    </header>
+
+    <nav>
+        <a href="#">Beranda</a>
+        <a href="#">Artikel</a>
+        <a href="#">Galeri</a>
+        <a href="#">Kontak</a>
+    </nav>
+
+    <div class="main">
+        <article>
+            <h2>Artikel</h2>
+            <section>
+                <h3>Section 1</h3>
+                <p>Isi section pertama.</p>
+            </section>
+            <section>
+                <h3>Section 2</h3>
+                <p>Isi section kedua.</p>
+            </section>
+            <section>
+                <h3>Section 3</h3>
+                <p>Isi section ketiga.</p>
+            </section>
+        </article>
+
+        <aside>
+            <h3>Galeri Foto</h3>
+            <img src="fahri1.jpeg" alt="Foto 1">
+            <img src="fahri2.jpeg" alt="Foto 2">
+        </aside>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Muhammad Alghifary Malik</p>
+    </footer>
+</body>
+</html>

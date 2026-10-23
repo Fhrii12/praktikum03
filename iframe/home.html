@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Home</title>
+    <style>
+        body { margin: 0; }
+        iframe { display: block; border: 0; }
+        .tengah { display: flex; }
+    </style>
+</head>
+<body>
+    <iframe src="header.html" style="width:100%; height:100px;"></iframe>
+
+    <div class="tengah">
+        <iframe src="menu.html" style="width:150px; height:calc(100vh - 150px);"></iframe>
+        <iframe src="praktikum1.html" name="showframe" style="flex:1; height:calc(100vh - 150px);"></iframe>
+    </div>
+
+    <iframe src="footer.html" style="width:100%; height:50px;"></iframe>
+</body>
+</html>
